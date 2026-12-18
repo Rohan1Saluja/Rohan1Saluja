@@ -2,6 +2,9 @@
 
 Here are a few Production Projects that I have worked on:
 
+**Xuman AI**
+https://xuman.ai
+
 **Stylezen** (might be taken down due to business shutdown)
 https://link.stylezen.co
 
