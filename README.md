@@ -22,7 +22,8 @@ Personal Product:
 
 **Calyrn - Smart Researcher**
 https://calyrn.xyz
-<img width="1086" height="362" alt="banner-wide" src="https://github.com/user-attachments/assets/d344ed2b-13f1-4a6b-a0d7-883ecd89efb8" />
+<img width="1440" height="960" alt="Calyrn-Market-Galaxy" src="https://github.com/user-attachments/assets/4cd10941-c18c-4b28-a1f3-2fc62ffabdc7" />
+
 
 -----------------------------------------------
 
